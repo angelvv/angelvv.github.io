@@ -1,11 +1,10 @@
 [Back to main page](index.md)
 
-Mengsen Zhang
+Wei Angel Huang
 ---
-mengsenz@stanford.edu
+angelvv@email.unc.edu
 
-Brain Dynamics Lab  
-Department of Psychiatry and Behavioral Sciences  
+Flavio Frohlich Lab  
+Department of Psychiatry 
 School of Medicine  
-Stanford University  
-401 Quarry Road, Stanford, California 94304
+University of North Carolina at Chapel Hill
