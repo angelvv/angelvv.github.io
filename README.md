@@ -1,3 +1,3 @@
 ## Welcome!
 
-This is a website about Mengsen Zhang's research. 
+This is a website about Angel Huang's research. 
