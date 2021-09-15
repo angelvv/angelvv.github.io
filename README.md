@@ -1,3 +1,3 @@
 ## Welcome!
 
-This is a website about Angel Huang's research. 
+This is a website about Wei Angel Huang's academic profile.
