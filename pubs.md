@@ -1,53 +1,68 @@
 [Back to main page](index.md) 
+
 # Publications
-### Complexity and topology of neural dynamics
-My postdoctoral work involves developing large-scale biophysical network models and new computational topology/geometry techniques to probe complex neural dynamics.
 
-* Mengsen Zhang and Manish Saggar (2020). **Complexity of resting brain dynamics shaped by multiscale structural constraints**. 
-[bioRxiv](https://doi.org/10.1101/2020.05.14.097196)
+\* denotes equal contribution.
 
-### Evolution of theoretical models and experimental paradigms of social coordination dynamics
-* Emmanuelle Tognoli, Mengsen Zhang, Armin Fuchs, Christopher Beetle, and J. A. Scott Kelso (2020). **Coordination Dynamics: A Foundation for Understanding Social Behavior**. *Frontiers in Human Neuroscience*, 14:317.
-[pdf](/docs/Tognoli2020_FoundationforSocialBehavior.pdf) | [DOI](https://www.frontiersin.org/article/10.3389/fnhum.2020.00317)
+## Neuroscience
 
-### Multiagent Coordination Dynamics
-How can multiple components form complex structure/dynamics on multiple levels/scales in natural complex adaptive systems (e.g. living, social systems)? In my doctoral work, I approached this problem by integrating empirical, theoretical, and methodological research, which I call the ***Human Firefly Trilogy***. The Triology is a series of three papers: 
+### Attention and cortical network dynamics
 
-* Mengsen Zhang, J. A. Scott Kelso, and Emmanuelle Tognoli (2018). **Critical diversity: Divided or united states of social coordination**. *PLOS ONE* 13(4): e0193843. 
-[pdf + SI](/docs/ZhangEtal_2018_Firefly_wSI.pdf)  | [DOI](https://doi.org/10.1371/journal.pone.0193843) 
-> The "Human Firefly" experiment.
+How oscillations and synchronization in thalamo-cortical and fronto-parietal networks support sustained attention and sensory processing.
 
-* Mengsen Zhang, Christopher Beetle, J. A. Scott Kelso, and Emmanuelle Tognoli (2019). **Connecting empirical phenomena and theoretical models of biological coordination across scales**. *Journal of the Royal Society Interface* 16: 20190360. 
-[pdf + SI](/docs/Zhang2019_CoordinationAcrossScales_wSI.pdf) | [DOI](https://doi.org/10.1098/rsif.2019.0360) |
-[arXiv](https://arxiv.org/abs/1812.00423)
-> The theoretical model derived from experimental observations in the Human Firefly experiment reported in Zhang, Kelso, Tognoli (2018).
+- Ross G, **Huang WA**, Zhang M, Radtke-Schuller S, Hopfinger J, Frohlich F (2026). Increased Sustained Attention and Neuronal Entrainment by Rhythmic Optogenetic Stimulation of the Ferret Dorsal Fronto-Parietal Network. *iScience*, 29(12), 118292. [doi:10.1016/j.isci.2026.118292](https://doi.org/10.1016/j.isci.2026.118292)
+- Ross G, **Huang WA**, Reiling J, Zhang M, Park J, Radtke-Schuller S, Hopfinger J, Zuberer A, Frohlich F (2025). Switching State to Engage and Sustain Attention: Dynamic Synchronization of the Frontoparietal Network. *Progress in Neurobiology*, 250, 102777. [doi:10.1016/j.pneurobio.2025.102777](https://doi.org/10.1016/j.pneurobio.2025.102777)
+- **Huang W**, Zhou Z, Stitt I, Ramasamy N, Radtke-Schuller S, Fröhlich F (2024). Causal oscillations in the visual thalamo-cortical network in sustained attention. *Current Biology*, 34(4), 727-739.e5. [doi:10.1016/j.cub.2023.12.067](https://doi.org/10.1016/j.cub.2023.12.067)
+- **Huang W** (2022). Perturbing the Neuronal Network Dynamics in the Higher-Order Thalamo-Cortical Network. PhD thesis, University of North Carolina at Chapel Hill.
+- Zhou ZC, **Huang W**, Yu Y, Neghabani E, Stitt I, Alexander M, Hamm J, Kato H, Frohlich F (2020). Stimulus-Specific Regulation of Context Differentiation in Posterior Parietal Cortex. *Scientific Reports*, 10, 13973. [doi:10.1038/s41598-020-70448-6](https://doi.org/10.1038/s41598-020-70448-6)
 
-* Mengsen Zhang, William D. Kalies, J. A. Scott Kelso, Emmanuelle Tognoli (2020). **Topological portraits of multiscale coordination dynamics"**. *Journal of Neuroscience Methods*, 339, 108672. 
-[pdf + SI](/docs/ZhangKKT2020_fireflyTDA_wSI.pdf) | [DOI](https://doi.org/10.1016/j.jneumeth.2020.108672) | [arXiv](https://arxiv.org/abs/1909.08809) | [Code](https://github.com/mengsenz/TopoDynamics) | [Talk](https://crowdcast.io/e/neuromatch/8)
-> Methodological paper on a topological approach to complex coordination pattern with multiple characteristic spatiotemporal scales. The method was based on exploratory analyses of single-trial dynamics recorded in the Human Firefly experiment.
+### Brain stimulation
 
-Together, they make up my dissertation:
+How electrical brain stimulation engages neuronal activity and affects cognition.
 
-* Mengsen Zhang (2018). **The Coordination Dynamics of Multiple Agents**. Doctoral Dissertation, Florida Atlantic University. 
-[pdf](/docs/Zhang_2018FAU_MultiagentCoordination.pdf) | 
-[ProQuest](https://pqdtopen.proquest.com/pubnum/10979968.html) | [Talk](https://youtu.be/37jR5IN1x78)
+- **Huang W**\*, Stitt I\*, Negahbani E, Passey D, Ahn S, Davey M, Dannhauer M, Doan T, Hoover A, Peterchev A, Radtke-Schuller S, Fröhlich F (2021). Transcranial alternating current stimulation entrains alpha oscillations by preferential phase synchronization of fast-spiking cortical neurons to stimulation waveform. *Nature Communications*, 12(1), 3151. [doi:10.1038/s41467-021-23021-2](https://doi.org/10.1038/s41467-021-23021-2)
+- Frohlich F\*, Force R\*, **Huang W**\*, Lustenberger C\*, McPherson T\*, Riddle J\*, Walker C\* (2021). Target Engagement with Transcranial Current Stimulation. Book chapter in: Brunoni AR, Nitsche MA, Loo CK (eds) *Transcranial Direct Current Stimulation in Neuropsychiatric Disorders: Clinical Principles and Management*. Springer. [doi:10.1007/978-3-030-76136-3_11](https://doi.org/10.1007/978-3-030-76136-3_11)
+- Alagapan S, Riddle J, **Huang W**, Hadar E, Shin HW, Frohlich F (2019). Network-targeted multi-site direct cortical stimulation enhances working memory by modulating phase lag of low-frequency oscillations. *Cell Reports*, 29, 2590-2598.e4. [doi:10.1016/j.celrep.2019.10.072](https://doi.org/10.1016/j.celrep.2019.10.072)
 
-### Human Dynamic Clamp (HDC) and Human-Virtural Parter Interaction (VPI)
-This group of studies investigate the neural and physiological changes in humans during social coordination with a "Virtual Partner" whose social coordinative behavior can be parameterically manipulated through modifying its governing equation. This was based on a new paradigm named the Human Dynamic Clamp (here's a [paper](https://doi.org/10.1073/pnas.1407486111)).
+### Eye movements and language
 
-* Guillaume Dumas, Aline Lefebvre, Mengsen Zhang, Emmanuelle Tognoli, and J.A. Scott Kelso (2018). **The Human Dynamic Clamp: a probe for Coordination across Neural, Behavioral, and Social Scales**. In: Müller S., Plath P., Radons G., Fuchs A. (eds). *Complexity and Synergetics* (Springer, Cham). 
-[DOI](https://doi.org/10.1007/978-3-319-64334-2_24) | [pdf](/docs/DumasEtal_2018_CNS.pdf)
-> A summary of the methodology. 
+Eye-tracking studies of visual search and word comprehension, including in primary progressive aphasia.
 
-* Mengsen Zhang, Guillaume Dumas, J. A. Scott Kelso, and Emmanuelle Tognoli. (2016). **Enhanced emotional responses during social coordination with a virtual partner**. *International Journal of Psychophysiology*, 104, 33-43. 
-[DOI](http://dx.doi.org/10.1016/j.ijpsycho.2016.04.001) | [pdf](/docs/Zhang_2016_emotionVPI_final.pdf)
-> We found elevated emotional responses for stable coordination and perceived humanness in the Virtual Partner.
+- Hurley R, Sander J, Nemeth K, Lapin R, **Huang W**, Seckin M (2021). Differential Eye Movements in Verbal and Nonverbal Search. *Frontiers in Communication*, 193. [doi:10.3389/fcomm.2021.654575](https://doi.org/10.3389/fcomm.2021.654575)
+- Seckin M, Mesulam M, Voss J, **Huang W**, Rogalski E, Hurley R (2016). Am I looking at a cat or a dog? Gaze in the semantic variant of primary progressive aphasia is subject to excessive taxonomic capture. *Journal of Neurolinguistics*, 37, 68-81. [doi:10.1016/j.jneuroling.2015.09.003](https://doi.org/10.1016/j.jneuroling.2015.09.003)
 
-### Other Publications
-* Emmanuelle Tognoli, Mengsen Zhang, and J. A. Scott Kelso (2018). **On the Nature of Coordination in Nature**. *Advances in Cognitive Neurodynamics VI* (Ed. JM Delgado-Garcia). 
-[DOI](https://doi.org/10.1007/978-981-10-8854-4_48) | [pdf](/docs/Tognoli_etal_NCN2018.pdf)
+## Health data science and machine learning
 
-* Mengsen Zhang, Craig Nordham, and J. A. Scott Kelso (2015). **Deterministic versus probabilistic causality in the brain: to cut or not to cut**. *Physics of Life Review*, 15: 136-138. 
-[DOI](http://dx.doi.org/10.1016/j.plrev.2015.10.002) | [pdf](/docs/Zhang_2015_causality.pdf)
+### Machine learning methods for health data
 
+Models for predicting rare or partially observed clinical outcomes, and for detection from imaging data.
+
+- Yan M, Xia M, **Huang WA**, Hong C, Goldstein BA, Engelhard MM (2025). Predicting Partially Observed Long-Term Outcomes with Adversarial Positive-Unlabeled Domain Adaptation. *Proceedings of Machine Learning Research*, 287, 672–690. [link](https://proceedings.mlr.press/v287/yan25a.html)
+- **Huang W**, Engelhard M, Henao R, Hill E, Weng Q, Scheer A, Maslow G, Coffman M, Dawson G, Goldstein B (2024). A conditional multi-label model to improve prediction of a rare outcome: an illustration predicting autism diagnosis. *Journal of Biomedical Informatics*, 157, 104711. [doi:10.1016/j.jbi.2024.104711](https://doi.org/10.1016/j.jbi.2024.104711)
+- Vicory J, Chandradevan R, Hernandez-Cerdan P, **Huang W**, Fox D, Qdais LA, McCormick M, Mol A, Walter R, Marron JS, Geha H, Khan A, Paniagua B (2021). Dental microfracture detection using wavelet features and machine learning. *Proc SPIE 11596, Medical Imaging 2021: Image Processing*, 115961R. [doi:10.1117/12.2580744](https://doi.org/10.1117/12.2580744)
+
+### Autism and neurodevelopmental conditions
+
+Co-occurring conditions, timing of diagnosis, and cognitive abilities in autistic children.
+
+- Coffman MC, Scheer A, Engelhard M, Franz L, Maslow G, Dawson G, Goldstein BA, **Huang WA** (2026). Characterizing the Prevalence of Co-Occurring Neurodevelopmental Conditions and Associations With the Timing of Diagnosis in Autism in Medicaid Claims Data. *Autism Research*, e70365. [doi:10.1002/aur.70365](https://doi.org/10.1002/aur.70365)
+- Howard J\*, Herold B\*, Major S, Leahy C, Ramseur II K, Franz L, Deaver M, Vermeer S, Carpenter KLH, Murias M, **Huang W**, Dawson G (2023). Associations between executive function and attention abilities and language and social communication skills in young autistic children. *Autism*.
+
+### Diabetes care and health equity
+
+Disparities in medication use, access to education, and outcomes in diabetes care.
+
+- German JC, **Huang WA**, Brucker A, Daniel K, Halpern DJ, Bhavsar NA, McPeek Hinz ER, Shannon RP, Pignone M, Crowley MJ, Batch BC, Goldstein BA, Spratt SE (2026). Low Uptake and Disparities in Therapeutic Inertia of Cardiorenal Protective Diabetes Medications for Patients With Type 2 Diabetes and Above-Target Hemoglobin A1c. *BMJ Open Diabetes Research & Care*, 14(2). [doi:10.1136/bmjdrc-2025-005546](https://doi.org/10.1136/bmjdrc-2025-005546)
+- Tharakan A, Hinz EM, Zhu E, Denmeade B, German JC, **Huang W**, Brucker A, Ricker J, Memering C, Spratt S (2024). Accessibility of Diabetes Education in the United States: Barriers, Policy Implications, and the Road Ahead. *Health Affairs Scholar*, 2(8), qxae097. [doi:10.1093/haschl/qxae097](https://doi.org/10.1093/haschl/qxae097)
+- German JC, Stirling A, Gorgone P, Brucker AR, **Huang W**, Dash S, ... & Goldstein BA (2024). Interactive Visualization Tool to Understand and Monitor Health Disparities in Diabetes Care and Outcomes. *Journal of Clinical and Translational Science*, 1–27. [doi:10.1017/cts.2024.542](https://doi.org/10.1017/cts.2024.542)
+
+## Posters and presentations
+
+- **Huang W**, Engelhard M, Henao R, Hill E, Scheer A, Maslow G, Coffman M, Dawson G, Goldstein B (2023). Multi-label models with embeddings to improve prediction of autism diagnosis. AI Health Poster Showcase, Duke University, Durham, NC.
+- **Huang W**, Engelhard M, Henao R, Maslow G, Dawson G, Goldstein B (2022). Building multi-label models to inform the likelihood of autism spectrum disorder. AI Health Poster Showcase, Duke University, Durham, NC.
+- **Huang W**, Zhou Z, Stitt I, Radtke-Schuller S, Frohlich F (2019). Causal role of the higher-order visual thalamo-cortical synchronization during sustained attention. Society for Neuroscience, Chicago, IL.
+- **Huang W**, Stitt I, Radtke-Schuller S, Zhou Z, Frohlich F (2018). Higher-order visual thalamus orchestrates cortico-cortical synchronization during sustained attention. Society for Neuroscience, San Diego, CA.
+- **Huang W**, Zhou Z, Radtke-Schuller S, Negahbani E, Frohlich F (2018). Higher-order visual thalamus: a potential stimulation target to facilitate cortico-cortical synchronization during visual processing. Carolina Neurostimulation Conference, Chapel Hill, NC.
+- **Huang W**, Negahbani E, Zhou Z, Radtke-Schuller S, Frohlich F (2018). Orchestration of cortico-cortical synchronization by the visual thalamus during visual processing. Computational and Systems Neuroscience Conference, Denver, CO.
+- **Huang W**, Stachel A, Inglima K, Pinto G, Lighter J, Cloonan S, Scipione M, Dubrovskaya Y, Phillips M, Chen D (2014). Reduction in Carbapenem-Resistant Klebsiella pneumoniae at a New York City Academic Medical Center Following a Multifactorial Intervention. 54th Interscience Conference on Antimicrobial Agents and Chemotherapy, Washington, DC.
 
