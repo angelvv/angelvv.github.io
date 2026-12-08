@@ -1,11 +1,5 @@
 [Back to main page](index.md)
 
----
-layout: default
----
-
-[Back to main page](/)
-
 **Angel Wei Huang, PhD**
 
 Email: [angel.huang90@gmail.com](mailto:angel.huang90@gmail.com)
