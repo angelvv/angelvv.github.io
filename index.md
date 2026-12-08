@@ -1,10 +1,12 @@
-[Publications](/pubs.html) | [CV](/docs/Angel_Huang_RCP_CV_no_phone.pdf) | [LinkedIn](https://www.linkedin.com/in/angel-wei-huang-phd-75426532/) | [Google Scholar](https://scholar.google.com/citations?user=1cMKYfAAAAAJ&hl=en) | [GitHub](https://github.com/angelvv) | [Contact](/contact.html) |
+| [My Story](/story.html) | [Publications](/pubs.html) | [CV](/docs/Angel_CV.pdf) | [LinkedIn](https://www.linkedin.com/in/angel-wei-huang-phd-75426532/) | [Google Scholar](https://scholar.google.com/citations?user=1cMKYfAAAAAJ&hl=en) | [GitHub](https://github.com/angelvv) | [Twitter](https://twitter.com/AngelWHuang) | [Contact](/contact.html) |
 
 ## Who am I
 
 I am Wei (Angel) Huang, a data scientist and neuroscientist. I build machine learning and statistical models for brain signals, wearable sensor data, and electronic health records (EHRs).
 
 I am currently a Senior Data Scientist at Pearson. Before that I was an AI Health Fellow at Duke University (2022–2025). I earned a Ph.D. in Neuroscience with a minor in Statistics at the University of North Carolina at Chapel Hill, in the lab of Dr. Flavio Fröhlich. I also hold an MPA in Health Policy and Management from New York University and a BA in Economics from Renmin University.
+
+How does an economics major end up modeling attention? Read [the story behind the work](/story.html).
 
 ## Current work
 
