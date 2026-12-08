@@ -1,6 +1,6 @@
 [Back to main page](index.md)
 
-**Angel Wei Huang, PhD**
+**Wei (Angel) Huang, PhD**
 
 Email: [angel.huang90@gmail.com](mailto:angel.huang90@gmail.com)
 
