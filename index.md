@@ -1,4 +1,4 @@
-[Publications](/pubs.html) | [CV](/docs/Angel_CV.pdf) | [LinkedIn](https://www.linkedin.com/in/angel-wei-huang-phd-75426532/) | [Google Scholar](https://scholar.google.com/citations?user=1cMKYfAAAAAJ&hl=en) | [GitHub](https://github.com/angelvv) | [Twitter](https://twitter.com/AngelWHuang) | [Contact](/contact.html) |
+[Publications](/pubs.html) | [CV](/docs/Angel_CV.pdf) | [LinkedIn](https://www.linkedin.com/in/angel-wei-huang-phd-75426532/) | [Google Scholar](https://scholar.google.com/citations?user=1cMKYfAAAAAJ&hl=en) | [GitHub](https://github.com/angelvv) | [Contact](/contact.html) |
 
 ## Who am I
 
