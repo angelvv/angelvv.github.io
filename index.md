@@ -2,7 +2,7 @@
 
 ## Who am I
 
-I am Angel Wei Huang, a data scientist and neuroscientist. I build machine learning and statistical models for brain signals, wearable sensor data, and electronic health records (EHRs).
+I am Wei (Angel) Huang, a data scientist and neuroscientist. I build machine learning and statistical models for brain signals, wearable sensor data, and electronic health records (EHRs).
 
 I am currently a Senior Data Scientist at Pearson. Before that I was an AI Health Fellow at Duke University (2022–2025). I earned a Ph.D. in Neuroscience with a minor in Statistics at the University of North Carolina at Chapel Hill, in the lab of Dr. Flavio Fröhlich. I also hold an MPA in Health Policy and Management from New York University and a BA in Economics from Renmin University.
 
