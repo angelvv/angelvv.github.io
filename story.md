@@ -3,7 +3,7 @@
 .story .lede { font-size: 1.1em; }
 .story .tl { position: relative; margin: 2em 0 1em; padding-left: 30px; }
 .story .tl::before { content: ""; position: absolute; left: 8px; top: 6px; bottom: 6px; width: 2px; background: linear-gradient(#ffcc00, rgba(255, 204, 0, 0.2)); }
-.story .tl-item { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 200px; gap: 14px; align-items: start; margin-bottom: 28px; }
+.story .tl-item { position: relative; margin-bottom: 28px; }
 .story .tl-item::before { content: ""; position: absolute; left: -28px; top: 16px; width: 14px; height: 14px; border-radius: 50%; background: #ffcc00; box-shadow: 0 0 0 4px #212121; }
 .story .tl-story { position: relative; background: #2b2b2b; border: 1px solid #444; border-radius: 8px; padding: 14px 16px; }
 .story .tl-story::before { content: ""; position: absolute; left: -7px; top: 17px; width: 12px; height: 12px; background: #2b2b2b; border-left: 1px solid #444; border-bottom: 1px solid #444; transform: rotate(45deg); }
@@ -12,12 +12,6 @@
 .story .tl-title { margin: 6px 0 8px; padding: 0; font-size: 1.25em; line-height: 1.3; color: #fff; text-shadow: none; }
 .story .tl-story p { margin: 0 0 10px; }
 .story .tl-story p:last-child { margin-bottom: 0; }
-.story .tl-skills { position: relative; background: rgba(255, 204, 0, 0.06); border: 1px dashed rgba(255, 204, 0, 0.5); border-radius: 8px; padding: 12px; }
-.story .tl-skills::before { content: ""; position: absolute; left: -15px; top: 22px; width: 14px; border-top: 2px dotted rgba(255, 204, 0, 0.6); }
-.story .tl-skills-label { margin: 0 0 8px; color: #ffcc00; font-weight: bold; font-size: 0.75em; letter-spacing: 0.08em; text-transform: uppercase; }
-.story .tl-skills ul { margin: 0; padding: 0; }
-.story .tl-skills li { list-style: none; margin: 0 0 6px; padding: 4px 8px; border-radius: 4px; background: rgba(255, 255, 255, 0.06); font-size: 0.85em; line-height: 1.35; }
-.story .tl-skills li:last-child { margin-bottom: 0; }
 .story .tl-quote { margin: 0 0 28px; padding: 2px 0 2px 16px; border-left: 3px solid #ffcc00; }
 .story .tl-quote blockquote { margin: 0; padding: 0; border: 0; color: #f0e7d5; font-size: 1.1em; font-style: italic; }
 .story .tl-quote figcaption { margin-top: 6px; color: #aaa; font-size: 0.85em; }
@@ -27,8 +21,6 @@
 .story .sum-from { margin: 0 0 8px; color: #ffcc00; font-size: 0.8em; }
 .story .sum-text { margin: 0; font-size: 0.9em; line-height: 1.4; }
 @media (max-width: 700px) {
-  .story .tl-item { grid-template-columns: minmax(0, 1fr); }
-  .story .tl-skills::before { display: none; }
   .story .sum { grid-template-columns: minmax(0, 1fr); }
 }
 </style>
@@ -51,16 +43,6 @@
 <p>The interviews rarely stayed on script. One night a father talked with us outside for a couple of hours. When we thanked him for giving us so much of his time, he said this was the relaxing part of his day. The exhausting part would start again when he went back inside to his family.</p>
 <p>What stayed with me was how alone he was with it. The data agreed with him: the biggest gap was resources and community support. So we organized the first national conference in China for families with autistic children and the organizations that support them. Seeing what it meant to those families, I knew I wanted to do more.</p>
 </div>
-<aside class="tl-skills">
-<p class="tl-skills-label">Skills gained</p>
-<ul>
-<li>Survey and interview research</li>
-<li>Field data collection and analysis</li>
-<li>Report and book-chapter writing</li>
-<li>Community organizing</li>
-<li>Listening before solving</li>
-</ul>
-</aside>
 </div>
 <!-- 2012–2014 -->
 <div class="tl-item">
@@ -71,15 +53,6 @@
 <p>To help at scale, I moved to New York for a master’s in health policy and management. Policy, I thought, was the lever. I learned how health systems are organized and paid for, and at NYU Langone I analyzed hospital infection data and presented the findings to physicians and pharmacists.</p>
 <p>But a different question kept pulling at me. Children with autism take in the world differently. What draws their attention and how their senses filter the world are different, so what they learn, and what they struggle with, is different too. I wanted to understand the wiring itself. In my last semester I joined a neuroscience lab at NYU and became a beginner again.</p>
 </div>
-<aside class="tl-skills">
-<p class="tl-skills-label">Skills gained</p>
-<ul>
-<li>Health policy and management</li>
-<li>Hospital data and survival analysis</li>
-<li>Presenting to clinicians</li>
-<li>First wet-lab techniques</li>
-</ul>
-</aside>
 </div>
 <figure class="tl-quote">
 <blockquote>“My experience is what I agree to attend to. Only those items which I notice shape my mind.”</blockquote>
@@ -94,16 +67,6 @@
 <p>Moving from a liberal arts background into neuroscience was not an easy transition. I enrolled in a post-baccalaureate program at Northwestern to take the science courses I had never had. At the same time I worked at the Cognitive Neurology and Alzheimer’s Disease Center, doing research with patients with primary progressive aphasia, a condition that gradually takes away language.</p>
 <p>We used eye-tracking to study how patients searched for a named object as words lost their meaning. I programmed the experiments, ran sessions with patients, and analyzed the eye-movement data. It led to my first co-authored research paper, and it showed me that where a person looks can tell you a great deal about what is happening in their mind.</p>
 </div>
-<aside class="tl-skills">
-<p class="tl-skills-label">Skills gained</p>
-<ul>
-<li>Core science coursework</li>
-<li>Eye-tracking experiment design</li>
-<li>Programming for experiments and analysis</li>
-<li>Research with patients</li>
-<li>Scientific writing</li>
-</ul>
-</aside>
 </div>
 <!-- 2016–2022 -->
 <div class="tl-item">
@@ -115,17 +78,6 @@
 <p>I also worked with people. Some patients with drug-resistant epilepsy have electrodes placed on the surface of the brain. I observed the surgery, then worked with these patients as they performed working memory tasks while we tested which stimulation patterns helped most. The answer depended on timing: how stimulation at different brain sites was aligned.</p>
 <p>It was exciting science. I could also see how many years lie between findings like these and a child who needs help now.</p>
 </div>
-<aside class="tl-skills">
-<p class="tl-skills-label">Skills gained</p>
-<ul>
-<li>Electrophysiology, optogenetics, brain stimulation</li>
-<li>Human ECoG research</li>
-<li>Signal processing and time-series analysis</li>
-<li>Statistics and machine learning</li>
-<li>Grant writing (NIH F31)</li>
-<li>Mentoring and conference organizing</li>
-</ul>
-</aside>
 </div>
 <figure class="tl-quote">
 <blockquote>“Knowing is not enough; we must apply. Willing is not enough; we must do.”</blockquote>
@@ -141,17 +93,6 @@
 <p>An autism evaluation needs a specialist, and specialists are hard to get to. But almost every child has an electronic health record from their earliest checkups. I built a new machine learning model that uses those early records to estimate a child’s likelihood of autism together with related neurodevelopmental conditions. It can raise a flag for clinicians, so children at risk are identified earlier and can start intervention sooner.</p>
 <p>Alongside it, I worked on health equity in diabetes care and on veteran deaths of despair, and learned how messy and how valuable real clinical data can be.</p>
 </div>
-<aside class="tl-skills">
-<p class="tl-skills-label">Skills gained</p>
-<ul>
-<li>EHR and claims data, SQL</li>
-<li>Deep learning with PyTorch</li>
-<li>Modeling rare outcomes</li>
-<li>Survival analysis and GEE</li>
-<li>LLMs and contrastive learning</li>
-<li>Partnering with clinicians</li>
-</ul>
-</aside>
 </div>
 <!-- 2025–present -->
 <div class="tl-item">
@@ -162,17 +103,6 @@
 <p>A model in a paper helps no one until it ships. In 2025 I joined Pearson as a Senior Data Scientist to get closer to the production side of solutions. I work on a wearable device that monitors activity, and I build the models that turn its sensor data into recognized behaviors, including the fidgeting that is typical of kids with ADHD and autism.</p>
 <p>Our goal is to help kids improve their focus and learn about their own behavior patterns, including how their activity levels relate to their attention. More than a decade after those conversations in Beijing, I am still working for the same families. The tools have changed.</p>
 </div>
-<aside class="tl-skills">
-<p class="tl-skills-label">Skills gained</p>
-<ul>
-<li>Wearable sensor ML</li>
-<li>Activity recognition and fidget detection</li>
-<li>Production deployment on AWS</li>
-<li>LLM reporting with safeguards</li>
-<li>Large-scale longitudinal analysis</li>
-<li>Working with product and engineering</li>
-</ul>
-</aside>
 </div>
 </div>
 <h2>What the path adds up to</h2>
