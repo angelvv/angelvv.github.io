@@ -1,4 +1,51 @@
-| [My Story](/story.html) | [Publications](/pubs.html) | [CV](/docs/Angel_Huang_RCP_CV_no_phone.pdf) | [LinkedIn](https://www.linkedin.com/in/angel-wei-huang-phd-75426532/) | [Google Scholar](https://scholar.google.com/citations?user=1cMKYfAAAAAJ&hl=en) | [GitHub](https://github.com/angelvv) | [Contact](/contact.html) |
+---
+layout: default
+---
+
+<style>
+.pg, .pg * { box-sizing: border-box; }
+.pg { margin: 0 0 20px; }
+.pg-hint { display: none; margin: 0 0 10px; color: #999; font-size: 12px; }
+.pg-lines { display: none; }
+.pg-center { margin: 0 0 12px; padding: 14px 16px; border: 2px solid #ffcc00; border-radius: 12px; background: #262626; text-align: center; }
+.pg-center-label { display: block; margin-bottom: 6px; color: #ffcc00; font-size: 10px; font-weight: bold; letter-spacing: 0.1em; text-transform: uppercase; }
+.pg-question { display: block; color: #fff; font-size: 15px; line-height: 1.35; }
+.pg-node { margin: 0 0 12px; padding: 10px 12px; border: 1px solid #444; border-radius: 8px; background: #2b2b2b; outline: none; }
+.pg-name { display: block; color: #fff; font-weight: bold; font-size: 14px; line-height: 1.25; }
+.pg-gives { display: block; margin-top: 4px; font-size: 12px; line-height: 1.35; }
+.pg-where { display: block; margin-top: 4px; color: #999; font-size: 11px; line-height: 1.35; }
+.pg-detail { margin-top: 8px; padding-top: 8px; border-top: 1px dashed #555; }
+.pg-detail-title { display: none; }
+.pg-detail ul { margin: 0; padding: 0; }
+.pg-detail li { list-style: none; margin: 0 0 3px; font-size: 12px; line-height: 1.35; }
+@media (min-width: 701px) {
+  .pg-hint { display: block; }
+  .pg { position: relative; display: grid; width: 650px; height: 550px; margin: 0 auto 20px; }
+  .pg > * { grid-area: 1 / 1; justify-self: start; align-self: start; }
+  .pg-lines { display: block; width: 650px; height: 550px; }
+  .pg-lines polygon { fill: rgba(255, 204, 0, 0.03); stroke: rgba(255, 204, 0, 0.5); stroke-width: 1.5; }
+  .pg-lines line { stroke: rgba(255, 204, 0, 0.35); stroke-width: 1; stroke-dasharray: 3 5; }
+  .pg-center { display: flex; flex-direction: column; justify-content: center; width: 210px; height: 210px; margin: 190px 0 0 220px; padding: 24px; border-radius: 50%; }
+  .pg-node { display: flex; flex-direction: column; justify-content: center; width: 200px; height: 130px; cursor: default; }
+  .pg-node:hover, .pg-node:focus { border-color: #ffcc00; background: #333; }
+  .pg-n1 { margin: 5px 0 0 225px; }
+  .pg-n2 { margin: 160px 0 0 439px; }
+  .pg-n3 { margin: 412px 0 0 357px; }
+  .pg-n4 { margin: 412px 0 0 93px; }
+  .pg-n5 { margin: 160px 0 0 11px; }
+  .pg-detail { display: none; position: absolute; z-index: 5; left: 325px; top: 295px; width: 222px; margin: 0; padding: 14px; transform: translate(-50%, -50%); border: 1px solid #ffcc00; border-radius: 12px; background: #1c1c1c; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.6); }
+  .pg-node:hover .pg-detail, .pg-node:focus .pg-detail { display: block; }
+  .pg:hover .pg-node:focus:not(:hover) .pg-detail { display: none; }
+  .pg-detail-title { display: block; margin-bottom: 8px; color: #ffcc00; font-size: 11px; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; }
+  .pg-detail li { margin-bottom: 4px; }
+}
+@media (min-width: 1040px) {
+  /* scale() does not change layout height, so the extra 25% goes into the bottom margin */
+  .pg { transform: scale(1.25); transform-origin: top center; margin-bottom: 158px; }
+}
+</style>
+
+| [My Story](/story.html) | [Publications](/pubs.html) | [CV](/docs/Angel_Huang_CV.pdf) | [LinkedIn](https://www.linkedin.com/in/angel-wei-huang-phd-75426532/) | [Google Scholar](https://scholar.google.com/citations?user=1cMKYfAAAAAJ&hl=en) | [GitHub](https://github.com/angelvv) | [Contact](/contact.html) |
 
 ## Who am I
 
@@ -7,6 +54,109 @@ I am Wei (Angel) Huang, a data scientist and neuroscientist. I build machine lea
 I am currently a Senior Data Scientist at Pearson. Before that I was an AI Health Fellow at Duke University (2022–2025). I earned a Ph.D. in Neuroscience with a minor in Statistics at the University of North Carolina at Chapel Hill, in the lab of Dr. Flavio Fröhlich. I also hold an MPA in Health Policy and Management from New York University and a BA in Economics from Renmin University.
 
 How does an economics major end up modeling attention? Read [the story behind the work](/story.html).
+
+## Five disciplines. One central question.
+
+Each stage of my training and work added one discipline, and all five serve the same question.
+
+<p class="pg-hint">Hover over a discipline to see the specific methods behind it.</p>
+<div class="pg">
+<svg class="pg-lines" viewBox="0 0 650 550" aria-hidden="true">
+<polygon points="325,70 539,225.5 457.3,477 192.7,477 111,225.5" />
+<line x1="325" y1="295" x2="325" y2="70" />
+<line x1="325" y1="295" x2="539" y2="225.5" />
+<line x1="325" y1="295" x2="457.3" y2="477" />
+<line x1="325" y1="295" x2="192.7" y2="477" />
+<line x1="325" y1="295" x2="111" y2="225.5" />
+</svg>
+<div class="pg-center">
+<span class="pg-center-label">The central question</span>
+<span class="pg-question">How can we better understand and support children whose brains work differently?</span>
+</div>
+<div class="pg-node pg-n1" tabindex="0">
+<span class="pg-name">Economics &amp; policy</span>
+<span class="pg-gives">Population-level thinking, health systems, social determinants</span>
+<span class="pg-where">Renmin · NYU (2008–2014)</span>
+<div class="pg-detail">
+<span class="pg-detail-title">Economics &amp; policy</span>
+<ul>
+<li>Survey and interview research (546 families)</li>
+<li>Randomized field studies</li>
+<li>Health policy analysis</li>
+<li>Hospital infection surveillance</li>
+<li>Survival analysis</li>
+<li>Stata, SPSS</li>
+</ul>
+</div>
+</div>
+<div class="pg-node pg-n2" tabindex="0">
+<span class="pg-name">Clinical neuroscience</span>
+<span class="pg-gives">Human cognition, language and attention, patient phenotyping</span>
+<span class="pg-where">Northwestern (2014–2016)</span>
+<div class="pg-detail">
+<span class="pg-detail-title">Clinical neuroscience</span>
+<ul>
+<li>Eye-tracking experiments (EyeLink)</li>
+<li>Primary progressive aphasia</li>
+<li>Visual search and word comprehension</li>
+<li>Experiment programming in MATLAB</li>
+<li>Testing sessions with patients</li>
+</ul>
+</div>
+</div>
+<div class="pg-node pg-n3" tabindex="0">
+<span class="pg-name">Computational neuroscience</span>
+<span class="pg-gives">Neural recordings, brain stimulation, mechanisms of attention</span>
+<span class="pg-where">UNC Chapel Hill (2016–2022)</span>
+<div class="pg-detail">
+<span class="pg-detail-title">Computational neuroscience</span>
+<ul>
+<li>Electrophysiology (LFP, spikes)</li>
+<li>Human ECoG</li>
+<li>Optogenetics and tACS</li>
+<li>Signal processing and time-series analysis</li>
+<li>Spiking network models (Brian2)</li>
+<li>Statistics (PhD minor)</li>
+<li>NIH F31 grant, first-author papers</li>
+</ul>
+</div>
+</div>
+<div class="pg-node pg-n4" tabindex="0">
+<span class="pg-name">AI &amp; health</span>
+<span class="pg-gives">Machine learning, clinical prediction, statistics</span>
+<span class="pg-where">Duke University (2022–2025)</span>
+<div class="pg-detail">
+<span class="pg-detail-title">AI &amp; health</span>
+<ul>
+<li>EHR and claims data (SQL)</li>
+<li>Python, PyTorch, scikit-learn</li>
+<li>Conditional multi-label models</li>
+<li>Contrastive learning with LLMs</li>
+<li>Statistical modeling (GEE, survival)</li>
+<li>Causal inference</li>
+<li>Interpretability (SHAP)</li>
+<li>Autism and neurodevelopment</li>
+</ul>
+</div>
+</div>
+<div class="pg-node pg-n5" tabindex="0">
+<span class="pg-name">Applied AI/ML</span>
+<span class="pg-gives">Wearables, production ML, LLMs, real-world products</span>
+<span class="pg-where">Pearson (2025–present)</span>
+<div class="pg-detail">
+<span class="pg-detail-title">Applied AI/ML</span>
+<ul>
+<li>Human activity recognition</li>
+<li>Fidget detection from sensor data</li>
+<li>Inference pipelines on AWS</li>
+<li>LLM reporting on Amazon Bedrock</li>
+<li>LLM evaluation and safeguards</li>
+<li>Longitudinal analysis of user behavior</li>
+<li>Cursor, VS Code, Claude Code</li>
+</ul>
+</div>
+</div>
+</div>
 
 ## Current work
 
@@ -45,13 +195,11 @@ The full list is on the [publications page](/pubs.html).
 ## Mentoring and service
 
 - Mentored 18 graduate and undergraduate researchers at Duke and UNC Chapel Hill, resulting in 11 collaborative publications and poster presentations.
-- Co-organized the Carolina Neurostimulation Conference (2018) and the Integrative Neurostimulation Conference (2020).
-- Co-organized the first National Conference for Families with Autistic Children in China (2012).
+- Co-organized the Carolina Neurostimulation Conference (2018) and the Integrative Neurostimulation Conference (2020), both in Chapel Hill, NC.
+- Co-organized the First National Conference on Families of Children with Autism and Social Assistance Organizations, Beijing, China (December 2011).
 
 ## Code
 
 - [RetainmentProject_TeamDataScience](https://github.com/angelvv/RetainmentProject_TeamDataScience): machine learning to predict student retention.
 - [AlgonautsVideo2021_KaggleChallenge](https://github.com/angelvv/AlgonautsVideo2021_KaggleChallenge): Jupyter notebook for analyzing an fMRI and video dataset.
 - More on [GitHub](https://github.com/angelvv).
-
-
