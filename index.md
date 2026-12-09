@@ -3,6 +3,10 @@ layout: default
 ---
 
 <style>
+.site-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; margin: 0 0 20px; padding: 0 10px 10px; border-bottom: 1px solid #434343; }
+@media (max-width: 700px) {
+  .site-nav { justify-content: flex-start; }
+}
 .pg, .pg * { box-sizing: border-box; }
 .pg { margin: 0 0 20px; }
 .pg-hint { display: none; margin: 0 0 10px; color: #999; font-size: 12px; }
@@ -45,7 +49,15 @@ layout: default
 }
 </style>
 
-| [My Story](/story.html) | [Publications](/pubs.html) | [CV](/docs/Angel_Huang_CV.pdf) | [LinkedIn](https://www.linkedin.com/in/angel-wei-huang-phd-75426532/) | [Google Scholar](https://scholar.google.com/citations?user=1cMKYfAAAAAJ&hl=en) | [GitHub](https://github.com/angelvv) | [Contact](/contact.html) |
+<nav class="site-nav">
+<a href="/story.html">My Story</a>
+<a href="/pubs.html">Publications</a>
+<a href="/docs/Angel_Huang_CV.pdf">CV</a>
+<a href="https://www.linkedin.com/in/angel-wei-huang-phd-75426532/">LinkedIn</a>
+<a href="https://scholar.google.com/citations?user=1cMKYfAAAAAJ&amp;hl=en">Google Scholar</a>
+<a href="https://github.com/angelvv">GitHub</a>
+<a href="/contact.html">Contact</a>
+</nav>
 
 ## Who am I
 
