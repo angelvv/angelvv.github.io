@@ -7,4 +7,4 @@ body { font-size: 16px; }
 .wrapper, section { max-width: 1000px; }
 #header { display: none; }
 section { margin-top: 0; }
-#title .credits.left { display: none; }
+#title p, #title hr, #title .credits { display: none; }
