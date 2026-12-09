@@ -25,6 +25,7 @@ layout: default
 @media (min-width: 900px) {
   .story .tl-item { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 22px; align-items: start; }
   .story .tl-photos { margin-top: 0; }
+  .story .ph-tall img { width: 68%; }
 }
 .story .tl-quote { margin: 0 0 28px; padding: 2px 0 2px 16px; border-left: 3px solid #ffcc00; }
 .story .tl-quote blockquote { margin: 0; padding: 0; border: 0; color: #f0e7d5; font-size: 1.1em; font-style: italic; }
@@ -107,18 +108,18 @@ layout: default
 <span class="tl-place">UNC Chapel Hill · Chapel Hill</span>
 <h3 class="tl-title">Inside the attention system</h3>
 <p>At UNC Chapel Hill I joined Dr. Flavio Fröhlich’s lab for a PhD in neuroscience with a minor in statistics. I recorded brain activity from ferrets while they performed a sustained attention task and found rhythms between the thalamus and cortex that support attention. Then we stimulated those circuits with light to test whether the rhythms actually drive behavior.</p>
-<p>The work also gave me a taste of another dream of mine: being a doctor. We performed cranial surgeries, injecting virus and implanting electrode and optrode arrays in a single session that could last a whole day. On those days we walked in under the stars and walked out under them again; the sun rose and set without us. Seeing a laser shift an animal’s state of attention and improve its performance made it all worth it.</p>
+<p>The work also gave me a taste of another dream of mine: being a doctor. We performed cranial surgeries, injecting virus and implanting electrode and optrode arrays in a single session that could last a whole day. On those days we walked in under the stars and walked out under them again. Seeing a laser shift an animal’s state of attention and improve its performance made it all worth it.</p>
 <p>I also worked with people. Some patients with drug-resistant epilepsy have electrodes placed on the surface of the brain. I observed the surgery, then worked with these patients as they performed working memory tasks while we tested which stimulation patterns helped most. The answer depended on timing: how stimulation at different brain sites was aligned.</p>
 <p>It was exciting science. I could also see how many years lie between findings like these and a child who needs help now.</p>
+</div>
+<aside class="tl-photos">
+<figure class="ph ph-tall">
+<img src="/assets/img/story/unc-sfn-poster.jpg" alt="Angel standing next to her research poster in a conference hall" width="864" height="1152" loading="lazy">
+<figcaption>Presenting the attention work at the Society for Neuroscience meeting, Chicago, 2019.</figcaption>
+</figure>
 <figure class="ph">
 <img src="/assets/img/story/unc-phd-hooding.jpg" alt="Angel in a doctoral cap and gown on the commencement stage, standing between two faculty members in academic regalia" width="1200" height="675" loading="lazy">
 <figcaption>PhD hooding at UNC Chapel Hill, 2022.</figcaption>
-</figure>
-</div>
-<aside class="tl-photos">
-<figure class="ph">
-<img src="/assets/img/story/unc-sfn-poster.jpg" alt="Angel standing next to her research poster in a conference hall" width="864" height="1152" loading="lazy">
-<figcaption>Presenting the attention work at the Society for Neuroscience meeting, Chicago, 2019.</figcaption>
 </figure>
 </aside>
 </div>
