@@ -7,9 +7,10 @@ layout: default
 @media (max-width: 700px) {
   .site-nav { justify-content: flex-start; }
 }
-.pg, .pg * { box-sizing: border-box; }
+.pg, .pg *, .pg-panel, .pg-panel * { box-sizing: border-box; }
 .pg { margin: 0 0 20px; }
-.pg-hint { display: none; margin: 0 0 10px; color: #999; font-size: 12px; }
+.pg-hint { margin: 0 0 10px; color: #999; font-size: 12px; }
+.pg-hint-tap, .pg-panel { display: none; }
 .pg-lines { display: none; }
 .pg-center { margin: 0 0 12px; padding: 14px 16px; border: 2px solid #ffcc00; border-radius: 12px; background: #262626; text-align: center; }
 .pg-center-label { display: block; margin-bottom: 6px; color: #ffcc00; font-size: 10px; font-weight: bold; letter-spacing: 0.1em; text-transform: uppercase; }
@@ -22,8 +23,36 @@ layout: default
 .pg-detail-title { display: none; }
 .pg-detail ul { margin: 0; padding: 0; }
 .pg-detail li { list-style: none; margin: 0 0 3px; font-size: 12px; line-height: 1.35; }
+@media (max-width: 700px) {
+  /* compact pentagon: same geometry as desktop, expressed in percentages of the width */
+  .pg { position: relative; display: grid; width: 100%; max-width: 440px; aspect-ratio: 650 / 550; margin: 0 auto 20px; }
+  .pg > * { grid-area: 1 / 1; justify-self: start; align-self: start; }
+  .pg-lines { display: block; width: 100%; height: 100%; }
+  .pg-lines polygon { fill: rgba(255, 204, 0, 0.03); stroke: rgba(255, 204, 0, 0.5); stroke-width: 1.5; }
+  .pg-lines line { stroke: rgba(255, 204, 0, 0.35); stroke-width: 1; stroke-dasharray: 3 5; }
+  .pg-center { display: flex; flex-direction: column; justify-content: center; width: 32.3%; aspect-ratio: 1; margin: 29.2% 0 0 33.8%; padding: 3%; border-radius: 50%; }
+  .pg-center-label { display: none; }
+  .pg-question { font-size: clamp(7.5px, 2.3vw, 10px); line-height: 1.3; }
+  .pg-node { display: flex; flex-direction: column; justify-content: center; width: 30.8%; aspect-ratio: 200 / 130; margin: 0; padding: 3px 5px; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .pg-node.is-open { border-color: #ffcc00; background: #333; }
+  .pg-name { font-size: clamp(9px, 3.1vw, 12.5px); line-height: 1.2; }
+  .pg-gives, .pg-where, .pg-detail { display: none; }
+  .pg-hint-hover { display: none; }
+  .pg-hint-tap { display: inline; }
+  .pg-panel { display: block; width: 100%; max-width: 440px; margin: -6px auto 20px; padding: 12px 14px; border: 1px solid #ffcc00; border-radius: 12px; background: #1c1c1c; }
+  .pg-panel[hidden] { display: none; }
+  .pg-panel-name { display: block; color: #ffcc00; font-size: 11px; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; }
+  .pg-panel-gives { display: block; margin-top: 4px; font-size: 12px; line-height: 1.35; }
+  .pg-panel-where { display: block; margin-top: 3px; color: #999; font-size: 11px; }
+  .pg-panel ul { margin: 8px 0 0; padding: 8px 0 0; border-top: 1px dashed #555; }
+  .pg-panel li { list-style: none; margin: 0 0 3px; font-size: 12px; line-height: 1.35; }
+  .pg-n1 { margin: 0.8% 0 0 34.6%; }
+  .pg-n2 { margin: 24.6% 0 0 67.5%; }
+  .pg-n3 { margin: 63.4% 0 0 54.9%; }
+  .pg-n4 { margin: 63.4% 0 0 14.3%; }
+  .pg-n5 { margin: 24.6% 0 0 1.7%; }
+}
 @media (min-width: 701px) {
-  .pg-hint { display: block; }
   .pg { position: relative; display: grid; width: 650px; height: 550px; margin: 0 auto 20px; }
   .pg > * { grid-area: 1 / 1; justify-self: start; align-self: start; }
   .pg-lines { display: block; width: 650px; height: 550px; }
@@ -71,7 +100,7 @@ How does an economics major end up modeling attention? Read [the story behind th
 
 Each stage of my training and work added one discipline, and all five serve the same question.
 
-<p class="pg-hint">Hover over a discipline to see the specific methods behind it.</p>
+<p class="pg-hint"><span class="pg-hint-hover">Hover over a discipline to see the specific methods behind it.</span><span class="pg-hint-tap">Tap a discipline to see the specific methods behind it.</span></p>
 <div class="pg">
 <svg class="pg-lines" viewBox="0 0 650 550" aria-hidden="true">
 <polygon points="325,70 539,225.5 457.3,477 192.7,477 111,225.5" />
@@ -169,6 +198,45 @@ Each stage of my training and work added one discipline, and all five serve the 
 </div>
 </div>
 </div>
+<div class="pg-panel" hidden></div>
+<script>
+(function () {
+var pg = document.querySelector('.pg');
+if (!pg) return;
+var panel = document.querySelector('.pg-panel');
+var nodes = pg.querySelectorAll('.pg-node');
+var phone = window.matchMedia('(max-width: 700px)');
+function closePanel() {
+panel.hidden = true;
+nodes.forEach(function (n) { n.classList.remove('is-open'); });
+}
+function line(cls, text) {
+var s = document.createElement('span');
+s.className = cls;
+s.textContent = text;
+return s;
+}
+nodes.forEach(function (n) {
+n.addEventListener('click', function (e) {
+if (!phone.matches) return;
+e.stopPropagation();
+var wasOpen = n.classList.contains('is-open');
+closePanel();
+if (wasOpen) return;
+n.classList.add('is-open');
+panel.textContent = '';
+panel.appendChild(line('pg-panel-name', n.querySelector('.pg-name').textContent));
+panel.appendChild(line('pg-panel-gives', n.querySelector('.pg-gives').textContent));
+panel.appendChild(line('pg-panel-where', n.querySelector('.pg-where').textContent));
+panel.appendChild(n.querySelector('.pg-detail ul').cloneNode(true));
+panel.hidden = false;
+});
+});
+panel.addEventListener('click', function (e) { e.stopPropagation(); });
+document.addEventListener('click', closePanel);
+phone.addEventListener('change', closePanel);
+})();
+</script>
 
 ## Current work
 
