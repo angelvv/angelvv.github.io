@@ -88,7 +88,7 @@ Each stage of my training and work added one discipline, and all five serve the 
 <div class="pg-node pg-n1" tabindex="0">
 <span class="pg-name">Economics &amp; policy</span>
 <span class="pg-gives">Population-level thinking, health systems, social determinants</span>
-<span class="pg-where">Renmin · NYU (2008–2014)</span>
+<span class="pg-where">Renmin U · NYU (2008–2014)</span>
 <div class="pg-detail">
 <span class="pg-detail-title">Economics &amp; policy</span>
 <ul>
@@ -104,7 +104,7 @@ Each stage of my training and work added one discipline, and all five serve the 
 <div class="pg-node pg-n2" tabindex="0">
 <span class="pg-name">Clinical neuroscience</span>
 <span class="pg-gives">Human cognition, language and attention, patient phenotyping</span>
-<span class="pg-where">Northwestern (2014–2016)</span>
+<span class="pg-where">Northwestern U (2014–2016)</span>
 <div class="pg-detail">
 <span class="pg-detail-title">Clinical neuroscience</span>
 <ul>
@@ -136,7 +136,7 @@ Each stage of my training and work added one discipline, and all five serve the 
 <div class="pg-node pg-n4" tabindex="0">
 <span class="pg-name">AI &amp; health</span>
 <span class="pg-gives">Machine learning, clinical prediction, statistics</span>
-<span class="pg-where">Duke University (2022–2025)</span>
+<span class="pg-where">Duke U (2022–2025)</span>
 <div class="pg-detail">
 <span class="pg-detail-title">AI &amp; health</span>
 <ul>
