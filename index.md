@@ -53,7 +53,7 @@ layout: default
 <a href="/story.html">My Story</a>
 <a href="/pubs.html">Publications</a>
 <a href="/docs/Angel_Huang_CV.pdf">CV</a>
-<a href="https://www.linkedin.com/in/angel-wei-huang-phd-75426532/">LinkedIn</a>
+<a href="https://www.linkedin.com/in/angel-wei-huang">LinkedIn</a>
 <a href="https://scholar.google.com/citations?user=1cMKYfAAAAAJ&amp;hl=en">Google Scholar</a>
 <a href="https://github.com/angelvv">GitHub</a>
 <a href="/contact.html">Contact</a>
