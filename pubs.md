@@ -1,4 +1,8 @@
-[Back to main page](index.md) 
+---
+layout: default
+---
+
+[Back to main page](/)
 
 # Publications
 
@@ -65,4 +69,3 @@ Disparities in medication use, access to education, and outcomes in diabetes car
 - **Huang W**, Zhou Z, Radtke-Schuller S, Negahbani E, Frohlich F (2018). Higher-order visual thalamus: a potential stimulation target to facilitate cortico-cortical synchronization during visual processing. Carolina Neurostimulation Conference, Chapel Hill, NC.
 - **Huang W**, Negahbani E, Zhou Z, Radtke-Schuller S, Frohlich F (2018). Orchestration of cortico-cortical synchronization by the visual thalamus during visual processing. Computational and Systems Neuroscience Conference, Denver, CO.
 - **Huang W**, Stachel A, Inglima K, Pinto G, Lighter J, Cloonan S, Scipione M, Dubrovskaya Y, Phillips M, Chen D (2014). Reduction in Carbapenem-Resistant Klebsiella pneumoniae at a New York City Academic Medical Center Following a Multifactorial Intervention. 54th Interscience Conference on Antimicrobial Agents and Chemotherapy, Washington, DC.
-
